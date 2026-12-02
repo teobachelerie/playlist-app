@@ -54,7 +54,7 @@ async function processRemoteQueue() {
 
 async function getYoutubeTitle(url) {
   try {
-    const { stdout } = await execFileAsync("yt-dlp", ["--get-title", url], {
+    const { stdout } = await execFileAsync("yt-dlp", ["--no-playlist", "--get-title", url], {
       timeout: 20000,
     });
     return stdout.trim();

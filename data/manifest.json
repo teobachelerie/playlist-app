@@ -1742,5 +1742,21 @@
     "colorLight": "rgba(254, 227, 212, 0.18)",
     "colorDark": "rgba(76, 60, 51, 0.45)",
     "addedAt": "2026-11-04T06:55:00.301Z"
+  },
+  {
+    "id": "davina-michelle-what-about-us",
+    "title": "What About Us",
+    "artist": "Davina Michelle",
+    "duration": 176,
+    "audioUrl": "https://9ps2b6di2gi0lcw7.public.blob.vercel-storage.com/audio/davina-michelle-what-about-us-FkqOrRC1P4QgLdcihtTiRu4LXPBLp0.mp3",
+    "lyricsUrl": null,
+    "wordsUrl": null,
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/25/c5/d025c55a-4c4a-30f6-d046-167a7d8b0c09/859722863970_cover.jpg/600x600bb.jpg",
+    "colorPrimary": "#062025",
+    "colorSecondary": "#2e3534",
+    "colorSoft": "rgba(11, 59, 67, 0.16)",
+    "colorLight": "rgba(133, 157, 161, 0.18)",
+    "colorDark": "rgba(3, 18, 20, 0.45)",
+    "addedAt": "2026-12-02T09:52:16.147Z"
   }
 ]

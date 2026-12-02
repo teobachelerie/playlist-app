@@ -47,6 +47,9 @@ async function extractAudioAndThumbnail(tmpDir, url) {
   console.log("→ Extraction audio + miniature via yt-dlp…");
   const outputTemplate = path.join(tmpDir, "track.%(ext)s");
   await execFileAsync("yt-dlp", [
+    // Un lien copié depuis un mix ou une playlist (…&list=…) ne doit prendre
+    // que la vidéo visée, pas toute la playlist (sinon des dizaines de titres).
+    "--no-playlist",
     "-x",
     "--audio-format",
     "mp3",
